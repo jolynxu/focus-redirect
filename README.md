@@ -1,6 +1,6 @@
 # extension to help study
 
-midterms season has been terrible. stops you from opening distracting sites.
+stops you from opening distracting sites.
 
 ## Features
 
